@@ -1,0 +1,6 @@
+{
+  "name": "Aptitude Test",
+  "description": "A high-security, proctored Online Aptitude Test Platform featuring real-time proctoring, focus loss detection, auto-save, and rich analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
